@@ -1,7 +1,6 @@
 # CS-305-Software-Security
 My CS-305 Software Security portfolio, including my Artemis Financial project and security reflections.
 
-# CS-305 Software Security Portfolio
 # Artemis Financial - Practices for Secure Software
 This repository contains my completed practices for Secure Software Report from CS-305. Throughout this project, I worked on improving the security of Java Spring Boot application by implementing SHA-256 hashing, configuring HTTPS, generating a self signed certificate, and using OWASP Dependency check to find potential vunerabilites.
 
